@@ -1,12 +1,12 @@
 {
-  "version": "0.1.8",
-  "download_url": "https://github.com/Cajuut/Cirrus_Installer/releases/download/0.1.8/Cirrus_Installer.exe",
-  "sha256": "033e9c23ee86c0467eae132ce3fbd90fa7bf781b863e2762c4f92bcea349d977",
+  "version": "0.1.9",
+  "download_url": "https://github.com/Cajuut/Cirrus_Installer/releases/download/0.1.9/Cirrus_Installer.exe",
+  "sha256": "570cb42ba3d829e5e9b4341b3aa9e9bc47fc0c4f18b931b07beb27462fd914bc",
   "notes": [
-    "インスタンスの作成時や作成後に、PNG・JPEG・WebPの画像をサムネイルに設定できます。",
-    "作成時に、Cirrus入りのFabric、CirrusなしのFabric、Vanilla、Forgeを選べるようになりました。",
-    "ForgeはLauncherの全22バージョンに対応しました。必要なファイルは初回起動時にセットアップされます。",
-    "Minecraftバージョンの選択メニューが画面内に収まり、候補が多いときはメニュー内でスクロールできるようになりました。",
-    "自動更新では配布ファイルのバージョンとダウンロード内容を確認し、設定を保持したままLauncher本体を差し替えます。"
+    "スキンを続けて切り替えても、後から選んだスキンの適用リクエストが消えないようにしました。Launcherはゲームで使っているアカウントに適用します。",
+    "Waypointが同名のシングルプレイワールド間で混ざる問題を、1.21.8と1.21.11で修正しました。",
+    "Waypointの読み込みに失敗しても、別のワールドの一覧が残ったり、読み込めなかったファイルを上書きしたりしないようにしました。",
+    "エモートホイールのリング外でクリックしたり、Bキーを離したりしても、エモートが発動しないようにしました。",
+    "連れ歩きペットの再配置先が見つからないときに、ペットが消えてしまう問題を修正しました。"
   ]
 }
