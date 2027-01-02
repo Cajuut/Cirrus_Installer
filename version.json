@@ -1,12 +1,11 @@
 {
-    "version":  "0.1.9",
-    "download_url":  "https://github.com/Cajuut/Cirrus_Installer/releases/download/0.1.9/Cirrus_Installer.exe",
-    "sha256":  "c2df10cd38710315bcdbdb2246a3f6a680106f9b4e1a84166c4cba82af2b5ca8",
-    "notes":  [
-                  "スキンを続けて切り替えても、後から選んだスキンの適用リクエストが消えないようにしました。Launcherはゲームで使っているアカウントに適用します。",
-                  "Waypointが同名のシングルプレイワールド間で混ざる問題を、1.21.8と1.21.11で修正しました。",
-                  "Waypointの読み込みに失敗しても、別のワールドの一覧が残ったり、読み込めなかったファイルを上書きしたりしないようにしました。",
-                  "エモートホイールのリング外でクリックしたり、Bキーを離したりしても、エモートが発動しないようにしました。",
-                  "連れ歩きペットの再配置先が見つからないときに、ペットが消えてしまう問題を修正しました。"
-              ]
+  "version": "0.2.0",
+  "download_url": "https://github.com/Cajuut/Cirrus_Installer/releases/download/0.2.0/Cirrus_Installer.exe",
+  "sha256": "5b8cffb260cad0b3aaf012e5bb70dc7c425b35a1aff65d93fc2b957fcc8cb4b1",
+  "notes": [
+    "Cirrus入りの1.21.11・1.21.8・1.8.9を起動するとき、必要なModを自動で取得して user-mods に配置・更新するようにしました。",
+    "Launcher本体とModの更新情報をGitHub Pagesから確認するように変更しました。Mod配信に接続できない場合は、配置済みのModで起動できます。",
+    "Modの配布ZIPに含まれていたバックアップを除き、3バージョン分の実行用JARだけにしました。",
+    "クレジットとライセンスのTauri・Minecraft Forgeのリンクを修正し、Rustライブラリのリンクを各crateの公開ページに差し替えました。LCEFの項目を整理し、CEFのライセンスを掲載しています。"
+  ]
 }
